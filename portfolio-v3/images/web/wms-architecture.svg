@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="500" viewBox="0 0 960 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-title architecture-desc" id="architecture-root">
+        <title id="architecture-title">Work management backend architecture</title>
+        <desc id="architecture-desc">Clients call a NestJS API whose feature modules read MySQL and MongoDB and notify through external services.</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #architecture-root { --color-paper:   #f5f5f5;   
+      --color-ink:     #2d3142;   
+      --color-muted:   #4f5d75;   
+      --color-accent:  #bf4520;   
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #architecture-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #architecture-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#architecture-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="architecture-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="architecture-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="architecture-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          
+          
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        
+
+        <rect x="208" y="96" width="416" height="328" rx="8" fill="#2d3142" stroke="#2d3142" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.10"/>
+<rect x="248" y="100" width="336" height="12" rx="2" fill="#f5f5f5"/>
+<text x="416" y="109" fill="#5a6580" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.14em">APPLICATION · DOCKER</text>
+<path d="M 176 260 H 228" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+<rect x="182.0" y="240" width="40" height="12" rx="2" fill="#f5f5f5"/>
+<text x="202" y="249" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">HTTPS</text>
+<path d="M 376 260 H 436" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+<rect x="382.0" y="240" width="48" height="12" rx="2" fill="#f5f5f5"/>
+<text x="406" y="249" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">ROUTES</text>
+<path d="M 304 176 V 228" fill="none" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#architecture-arrow)"/>
+<rect x="312" y="196" width="56" height="12" rx="2" fill="#f5f5f5"/>
+<text x="340" y="205" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">SELECTS</text>
+<path d="M 600 180 H 676" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+<rect x="612.0" y="160" width="56" height="12" rx="2" fill="#f5f5f5"/>
+<text x="640" y="169" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">TYPEORM</text>
+<path d="M 600 260 H 676" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+<rect x="609.0" y="240" width="62" height="12" rx="2" fill="#f5f5f5"/>
+<text x="640" y="249" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">MONGOOSE</text>
+<path d="M 600 340 H 676" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#architecture-arrow)"/>
+<rect x="606.0" y="320" width="68" height="12" rx="2" fill="#f5f5f5"/>
+<text x="640" y="329" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.06em">HTTP · SDK</text>
+<rect x="40" y="232" width="136" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="40" y="232" width="136" height="56" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<rect x="48" y="238" width="48" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="72.0" y="247" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">CLIENT</text>
+<text x="108.0" y="262" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">Web · Mobile</text>
+<text x="108.0" y="276" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">REST · JSON</text>
+<rect x="232" y="120" width="144" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="232" y="120" width="144" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.20"/>
+<rect x="240" y="126" width="30" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="255.0" y="135" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">ENV</text>
+<text x="304.0" y="150" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">Env config</text>
+<text x="304.0" y="164" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">per environment</text>
+<rect x="232" y="232" width="144" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="232" y="232" width="144" height="56" rx="6" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<rect x="240" y="238" width="30" height="12" rx="2" fill="none" stroke="#bf4520" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="255.0" y="247" fill="#bf4520" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">API</text>
+<text x="304.0" y="262" fill="#bf4520" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">NestJS API</text>
+<text x="304.0" y="276" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">main.ts · AppModule</text>
+<rect x="440" y="140" width="160" height="240" rx="6" fill="#f5f5f5"/>
+<rect x="440" y="140" width="160" height="240" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<rect x="448" y="146" width="30" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="463.0" y="155" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">MOD</text>
+<text x="520.0" y="184" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">Feature modules</text>
+<text x="520" y="222" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">auth · tasks</text>
+<text x="520" y="238" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">stock · hr · mobile</text>
+<text x="520" y="254" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">accounting · sales</text>
+<text x="520" y="270" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">config · notification</text>
+<rect x="680" y="152" width="200" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="680" y="152" width="200" height="56" rx="6" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<rect x="688" y="158" width="30" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="703.0" y="167" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">SQL</text>
+<text x="780.0" y="182" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">MySQL · 3 connections</text>
+<text x="780.0" y="196" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">business data</text>
+<rect x="680" y="232" width="200" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="680" y="232" width="200" height="56" rx="6" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<rect x="688" y="238" width="42" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="709.0" y="247" fill="#4f5d75" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">NOSQL</text>
+<text x="780.0" y="262" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">MongoDB · 2 connections</text>
+<text x="780.0" y="276" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">tasks · events</text>
+<rect x="680" y="312" width="200" height="56" rx="6" fill="#f5f5f5"/>
+<rect x="680" y="312" width="200" height="56" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+<rect x="688" y="318" width="30" height="12" rx="2" fill="none" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.4"/>
+<text x="703.0" y="327" fill="#2d3142" font-size="7" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.08em">EXT</text>
+<text x="780.0" y="342" fill="#2d3142" font-size="12" font-family="'Geist', sans-serif" text-anchor="middle" font-weight="600">External services</text>
+<text x="780.0" y="356" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">FCM · Telegram · Tracking</text>
+<text x="680" y="396" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start">Production adds:</text>
+<text x="680" y="408" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start">extra database connections</text>
+<line x1="30" y1="452" x2="930" y2="452" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
+<text x="30" y="468" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.14em">LEGEND</text>
+<rect x="110" y="460" width="20" height="12" rx="3" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+<text x="140" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Entry point</text>
+<rect x="240" y="460" width="20" height="12" rx="3" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="270" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Internal</text>
+<rect x="350" y="460" width="20" height="12" rx="3" fill="#2d3142" stroke="#4f5d75" stroke-width="1" fill-opacity="0.05"/>
+<text x="380" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Datastore</text>
+<rect x="470" y="460" width="20" height="12" rx="3" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+<text x="500" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">External</text>
+<rect x="580" y="460" width="20" height="12" rx="3" fill="#2d3142" stroke="#2d3142" stroke-width="1" stroke-dasharray="4,3" fill-opacity="0.02" stroke-opacity="0.20"/>
+<text x="610" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Config</text>
+<line x1="680" y1="466" x2="702" y2="466" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="710" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Call</text>
+<line x1="770" y1="466" x2="792" y2="466" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="800" y="469" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="start" letter-spacing="0.06em">Config read</text>
+
+
+      </svg>

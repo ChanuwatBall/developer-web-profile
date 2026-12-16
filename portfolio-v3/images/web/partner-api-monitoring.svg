@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1000" height="752" viewBox="0 0 1000 752" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="api-monitoring-title api-monitoring-desc" id="api-monitoring-root">
+<title id="api-monitoring-title">API Monitoring Screen</title>
+<desc id="api-monitoring-desc">Mock-up of a delivery monitoring screen. Not built yet; all figures are sample data.</desc>
+<defs>
+      <style>#api-monitoring-root { color: #2d3142; }
+      #api-monitoring-root .diagram-container { width:100%;overflow-x:auto }
+      @media print {
+#api-monitoring-root .diagram-container { overflow-x:visible }
+}</style><pattern id="api-monitoring-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#2d3142" fill-opacity="0.1"/></pattern><marker id="api-monitoring-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker><marker id="api-monitoring-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f5f5"/>
+<rect width="100%" height="100%" fill="url(#api-monitoring-dots)" opacity="0.55"/>
+<text x="40" y="36" fill="#4f5d75" font-size="10" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.18em">WIREFRAME · REALTIME RELAY</text>
+<text x="40" y="68" fill="#2d3142" font-size="28" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start" letter-spacing="-0.01em">Is the partner receiving our positions?</text>
+<rect x="24" y="96" width="952" height="600" rx="8" fill="#ffffff" stroke="#2d3142" stroke-width="1" stroke-opacity="0.18"/>
+<line x1="24" y1="144" x2="976" y2="144" stroke="#2d3142" stroke-opacity="0.1"/>
+<circle cx="48" cy="120" r="4" fill="#2d3142"/>
+<text x="64" y="125" fill="#2d3142" font-size="14" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Realtime Relay · API Monitor</text>
+<text x="952" y="124" fill="#4f5d75" font-size="9" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="end" letter-spacing="0.12em">LAST RUN 10:30:00 · EVERY 30 S</text>
+<rect x="48" y="164" width="220" height="96" rx="6" fill="#f5f5f5" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="64" y="188" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">SUCCESS · 1H</text>
+<text x="64" y="222" fill="#2d3142" font-size="34" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start">118/120</text>
+<text x="64" y="246" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">HTTP 200 · 98.3%</text>
+<rect x="276" y="164" width="220" height="96" rx="6" fill="#f5f5f5" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="292" y="188" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">ROWS SENT · 1H</text>
+<text x="292" y="222" fill="#2d3142" font-size="34" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start">8,420</text>
+<text x="292" y="246" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">positions sent</text>
+<rect x="504" y="164" width="220" height="96" rx="6" fill="#f5f5f5" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="520" y="188" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">FILTERED · 1H</text>
+<text x="520" y="222" fill="#2d3142" font-size="34" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start">312</text>
+<text x="520" y="246" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">3.6% of rows read</text>
+<rect x="732" y="164" width="220" height="96" rx="6" fill="#f5f5f5" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="748" y="188" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">LATENCY · P95</text>
+<text x="748" y="222" fill="#2d3142" font-size="34" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start">840 ms</text>
+<text x="748" y="246" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Partner endpoint</text>
+<rect x="48" y="276" width="576" height="192" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="64" y="300" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">ROWS PER RUN · LAST 20</text>
+<line x1="64" y1="432" x2="608" y2="432" stroke="#2d3142" stroke-opacity="0.2"/>
+<rect x="68" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="95" y="356" width="16" height="76" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="122" y="364" width="16" height="68" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="149" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="176" y="356" width="16" height="76" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="203" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="230" y="364" width="16" height="68" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="257" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="284" y="428" width="16" height="4" rx="1" fill="#bf4520" stroke="none" stroke-width="1"/><text x="292" y="420" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="middle">✕</text>
+<rect x="311" y="336" width="16" height="96" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="338" y="356" width="16" height="76" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="365" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="392" y="364" width="16" height="68" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="419" y="356" width="16" height="76" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="446" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="473" y="428" width="16" height="4" rx="1" fill="#bf4520" stroke="none" stroke-width="1"/><text x="481" y="420" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="middle">✕</text>
+<rect x="500" y="336" width="16" height="96" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="527" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="554" y="364" width="16" height="68" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<rect x="581" y="360" width="16" height="72" rx="2" fill="#4f5d75" stroke="none" stroke-width="1"/>
+<text x="64" y="454" fill="#bf4520" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">✕ failed run</text>
+<rect x="640" y="276" width="312" height="192" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="656" y="300" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">HEALTH</text>
+<circle cx="660" cy="324" r="3" fill="#4f5d75"/>
+<text x="672" y="328" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Tracking database</text>
+<text x="936" y="328" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="end">Connected</text>
+<circle cx="660" cy="352" r="3" fill="#4f5d75"/>
+<text x="672" y="356" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Device database</text>
+<text x="936" y="356" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="end">Connected</text>
+<circle cx="660" cy="380" r="3" fill="#4f5d75"/>
+<text x="672" y="384" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Partner endpoint</text>
+<text x="936" y="384" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="end">200 OK</text>
+<circle cx="660" cy="408" r="3" fill="#4f5d75"/>
+<text x="672" y="412" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">serviceStatus</text>
+<text x="936" y="412" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="end">Enabled</text>
+<circle cx="660" cy="436" r="3" fill="#4f5d75"/>
+<text x="672" y="440" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Pending rows</text>
+<text x="936" y="440" fill="#4f5d75" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="end">142 rows</text>
+<rect x="48" y="484" width="904" height="192" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1" stroke-opacity="0.12"/><text x="64" y="508" fill="#5a6580" font-size="9" font-weight="500" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start" letter-spacing="0.14em">DELIVERY LOG</text>
+<text x="64" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Time</text>
+<text x="200" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Read</text>
+<text x="328" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Filtered</text>
+<text x="440" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Sent</text>
+<text x="552" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">HTTP</text>
+<text x="664" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Response</text>
+<text x="776" y="536" fill="#5a6580" font-size="12" font-weight="600" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Result</text>
+<line x1="64" y1="548" x2="936" y2="548" stroke="#2d3142" stroke-opacity="0.1"/>
+<text x="64" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">10:30:00</text>
+<text x="200" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">75</text>
+<text x="328" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">3</text>
+<text x="440" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">72</text>
+<text x="552" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">200</text>
+<text x="664" y="568" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">610 ms</text>
+<text x="776" y="568" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">OK · deleted</text>
+<line x1="64" y1="576" x2="936" y2="576" stroke="#2d3142" stroke-opacity="0.1"/>
+<text x="64" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">10:29:30</text>
+<text x="200" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">71</text>
+<text x="328" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">2</text>
+<text x="440" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">69</text>
+<text x="552" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">200</text>
+<text x="664" y="596" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">580 ms</text>
+<text x="776" y="596" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">OK · deleted</text>
+<rect x="56" y="605" width="888" height="28" rx="4" fill="#bf4520" stroke="none" stroke-width="1" fill-opacity="0.08"/>
+<line x1="64" y1="604" x2="936" y2="604" stroke="#2d3142" stroke-opacity="0.1"/>
+<text x="64" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">10:29:00</text>
+<text x="200" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">76</text>
+<text x="328" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">4</text>
+<text x="440" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">72</text>
+<text x="552" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">503</text>
+<text x="664" y="624" fill="#bf4520" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">2,140 ms</text>
+<text x="776" y="624" fill="#bf4520" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">Failed · kept</text>
+<line x1="64" y1="632" x2="936" y2="632" stroke="#2d3142" stroke-opacity="0.1"/>
+<text x="64" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">10:28:30</text>
+<text x="200" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">73</text>
+<text x="328" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">1</text>
+<text x="440" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">72</text>
+<text x="552" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">200</text>
+<text x="664" y="652" fill="#2d3142" font-size="11" font-weight="400" font-family="'Geist Mono',ui-monospace,Menlo,'Noto Sans Thai',Thonburi,monospace" text-anchor="start">640 ms</text>
+<text x="776" y="652" fill="#2d3142" font-size="12" font-weight="400" font-family="'Geist','Noto Sans Thai',Thonburi,system-ui,sans-serif" text-anchor="start">OK · deleted</text>
+<text x="40" y="728" fill="#2d3142" font-size="15" font-weight="400" font-family="'Instrument Serif',Georgia,'Noto Serif Thai',Thonburi,serif" text-anchor="start" font-style="italic">Mock-up: this screen is not built yet. All figures are sample data.</text>
+</svg>
