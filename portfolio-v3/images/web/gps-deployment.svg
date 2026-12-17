@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1000" viewBox="0 0 960 1000" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif">
+<title id="t">GPS tracking platform deployment architecture</title>
+<desc id="d">GPS devices send data over TCP through a proxy to Java receivers on a Kubernetes cluster. Mobile and web clients use APIs over HTTPS, and an integration service sends data to a partner endpoint, using MariaDB and MongoDB. The React web app is pushed to Git, pulled on a Linux server and run with Docker Compose. The API jar is pushed to Git and deployed by CI/CD to Kubernetes on Linux.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto-start-reverse"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f5f5"/>
+<rect x="24" y="104" width="150" height="72" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="99.0" y="137.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">GPS devices</text>
+<text x="99.0" y="156.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">in vehicles</text>
+<path d="M 178 140 H 236" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="207.0" y="133" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">TCP</text>
+<rect x="240" y="104" width="110" height="72" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="295.0" y="145.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Proxy</text>
+<path d="M 354 140 H 402" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="378.0" y="133" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">TCP</text>
+<rect x="406" y="32" width="324" height="236" rx="10" fill="#2d3142" fill-opacity="0.04" stroke="#2d3142" stroke-opacity="0.25"/>
+<text x="568.0" y="52" font-size="11" font-weight="600" fill="#5a6580" text-anchor="middle">KUBERNETES CLUSTER</text>
+<rect x="422" y="64" width="92" height="48" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="468.0" y="93.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Worker 1</text>
+<rect x="522" y="64" width="92" height="48" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="568.0" y="93.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Worker 2</text>
+<rect x="622" y="64" width="92" height="48" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="668.0" y="93.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Worker 3</text>
+<rect x="422" y="156" width="142" height="72" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="493.0" y="189.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">TCP receiver</text>
+<text x="493.0" y="208.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java</text>
+<rect x="578" y="156" width="136" height="72" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="646.0" y="189.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">TCP receiver</text>
+<text x="646.0" y="208.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java</text>
+<rect x="786" y="32" width="150" height="648" rx="10" fill="#2d3142" fill-opacity="0.04" stroke="#2d3142" stroke-opacity="0.25"/>
+<text x="861.0" y="52" font-size="11" font-weight="600" fill="#5a6580" text-anchor="middle">DATA</text>
+<rect x="800" y="190" width="122" height="80" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="861.0" y="235.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">MariaDB</text>
+<rect x="800" y="370" width="122" height="80" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="861.0" y="415.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">MongoDB</text>
+<path d="M 734 140 H 782" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="758.0" y="133" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">write</text>
+<rect x="24" y="300" width="150" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="99.0" y="337.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Mobile app</text>
+<path d="M 178 332 H 452" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="315.0" y="325" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">HTTPS</text>
+<rect x="456" y="300" width="220" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="566.0" y="329.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">API</text>
+<text x="566.0" y="348.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java · Kubernetes</text>
+<path d="M 680 332 H 782" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="731.0" y="325" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">read / write</text>
+<rect x="24" y="396" width="150" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="99.0" y="433.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Web browser</text>
+<path d="M 178 428 H 452" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="315.0" y="421" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">HTTPS</text>
+<rect x="456" y="396" width="220" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="566.0" y="425.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">API</text>
+<text x="566.0" y="444.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java · Kubernetes</text>
+<path d="M 680 428 H 782" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="731.0" y="421" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">read / write</text>
+<path d="M 99 460 V 524 H 452" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="277" y="517" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">HTTPS · web pages</text>
+<rect x="456" y="492" width="220" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="566.0" y="521.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">React web</text>
+<text x="566.0" y="540.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Docker · Linux</text>
+<rect x="24" y="600" width="150" height="64" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="99.0" y="629.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Partner endpoint</text>
+<text x="99.0" y="648.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">external system</text>
+<path d="M 452 632 H 178" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="315.0" y="625" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">HTTPS · JSON / response</text>
+<rect x="456" y="600" width="220" height="64" rx="8" fill="#ffffff" stroke="#bf4520" stroke-width="1.2"/>
+<text x="566.0" y="629.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Integration service</text>
+<text x="566.0" y="648.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java · Spring Boot</text>
+<path d="M 782 632 H 680" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="731.0" y="625" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">read</text>
+<rect x="24" y="704" width="912" height="128" rx="10" fill="#2d3142" fill-opacity="0.04" stroke="#2d3142" stroke-opacity="0.25"/>
+<text x="480.0" y="724" font-size="11" font-weight="600" fill="#5a6580" text-anchor="middle">WEB DEPLOYMENT (REACT)</text>
+<rect x="44" y="740" width="210" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="149.0" y="771.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">React project</text>
+<text x="149.0" y="790.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Dockerfile · Docker Compose</text>
+<path d="M 258 774 H 300" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="279.0" y="767" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">push</text>
+<rect x="304" y="740" width="150" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="379.0" y="779.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Git repository</text>
+<path d="M 458 774 H 540" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="499.0" y="767" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">clone / pull</text>
+<rect x="544" y="740" width="170" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="629.0" y="779.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Linux server</text>
+<path d="M 718 774 H 760" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="739.0" y="767" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">run</text>
+<rect x="764" y="740" width="152" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="840.0" y="771.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Docker</text>
+<text x="840.0" y="790.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">build · up</text>
+<rect x="24" y="848" width="912" height="128" rx="10" fill="#2d3142" fill-opacity="0.04" stroke="#2d3142" stroke-opacity="0.25"/>
+<text x="480.0" y="868" font-size="11" font-weight="600" fill="#5a6580" text-anchor="middle">API DEPLOYMENT (JAVA)</text>
+<rect x="44" y="884" width="210" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="149.0" y="915.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">api.jar</text>
+<text x="149.0" y="934.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">Java build</text>
+<path d="M 258 918 H 300" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="279.0" y="911" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">push</text>
+<rect x="304" y="884" width="150" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="379.0" y="923.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Git repository</text>
+<path d="M 458 918 H 540" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="499.0" y="911" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">trigger</text>
+<rect x="544" y="884" width="170" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="629.0" y="923.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">CI/CD pipeline</text>
+<path d="M 718 918 H 760" fill="none" stroke="#4f5d75" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="739.0" y="911" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">deploy</text>
+<rect x="764" y="884" width="152" height="68" rx="8" fill="#ffffff" stroke="#4f5d75" stroke-width="1.2"/>
+<text x="840.0" y="915.0" font-size="15" font-weight="600" fill="#2d3142" text-anchor="middle">Kubernetes</text>
+<text x="840.0" y="934.0" font-size="11" font-weight="400" fill="#5a6580" text-anchor="middle">on Linux</text>
+</svg>

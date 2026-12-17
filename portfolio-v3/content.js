@@ -28,7 +28,7 @@ window.IMAGES = {
   intData:        { label: "Data exchange diagram", src: "images/web/partner-data-exchange.svg", icon: "diagram" },
   intMonitor:     { label: "API monitoring mock-up (not built yet, sample data)", src: "images/web/partner-api-monitoring.svg" },
 
-  deploy:         { label: "Deployment architecture diagram", src: null, icon: "diagram" }
+  deploy:         { label: "GPS platform deployment architecture", src: "images/web/gps-deployment.svg", icon: "diagram" }
 };
 
 window.CONTACT = {
@@ -54,15 +54,15 @@ window.GPS = {
   features: ["Ingestion of location data from GPS devices", "Processing of tracking information", "Tracking services in web applications", "Backend APIs for tracking data", "Realtime fleet map with vehicle status", "Vehicle detail view with sensor, signal and location readouts", "Route history with playback, distance, time and top speed", "Geofence names shown on vehicle locations"],
   responsibilities: ["System design and development", "Frontend and backend development", "Database query development and optimization", "API development", "Database indexing", "Deployment and system maintenance", "Troubleshooting and production support"],
   stack: ["React", "Java", "Spring Boot", "MariaDB", "MySQL", "MongoDB", "Docker", "Kubernetes", "Linux"],
-  architecture: "A React frontend and a Java Spring Boot backend, with MariaDB / MySQL and MongoDB for data, running on Linux with Docker and Kubernetes. The diagrams below are reserved for the real system drawings.",
+  architecture: "A React frontend and a Java Spring Boot backend, with MariaDB / MySQL and MongoDB for data, running on Linux with Docker and Kubernetes.",
   diagrams: ["gpsBackend", "gpsClient"],
   gallery: ["gpsMap", "gpsVehicle", "gpsHistory"],
   challenges: [
-    ["Continuous write volume", "TODO: describe the specific problem you faced receiving data from the fleet and how you solved it"],
-    ["Query performance on tracking data", "TODO: add one real slow query case, the index or rewrite you applied, and the measured effect"],
-    ["Production troubleshooting", "TODO: add one incident, how you diagnosed it, and what you changed"]
+    ["Continuous write volume", "A large fleet of GPS devices reports every minute. I scaled the data receivers horizontally by adding Kubernetes worker nodes and pods."],
+    ["Query performance on tracking data", "Queries joining tracking data across several tables were slow. I rewrote them as native queries that return only the required fields as maps instead of full models, and indexed the columns used in WHERE and JOIN clauses."],
+    ["Multi-device session management", "Each user had a single token shared across all devices. I separated sessions by device UUID and timestamp, so users can see and manage each one."]
   ],
-  results: ["TODO: add measured outcomes you are allowed to publish (for example query time or uptime)"]
+  results: ["Cut lookup time across multiple databases from 2–3 minutes to under 10 seconds for accounts with 100 or more vehicles", "Made route history load faster while adding more detail: separately recorded events alongside positions, plus calculated route summaries"]
 };
 
 window.PROJECTS = [
@@ -71,12 +71,15 @@ window.PROJECTS = [
     overview: "An internal company web application for managing tasks and tracking work progress and status.",
     purpose: "Give the company one place to manage tasks and see where each piece of work stands.",
     features: ["Task management", "Work status tracking: pending, in progress and completed", "Dashboard summary of job counts", "Technician assignment with Telegram notification", "File attachments on jobs", "Vehicle sync to the tracking service when a job is finished"],
-    responsibilities: ["Designed the system", "Primarily developed it independently", "TODO: add deployment and maintenance role"],
+    responsibilities: ["Designed the system", "Primarily developed it independently", "Enhanced the web interface and API to meet user needs, such as adding new job types and statuses", "TODO: add deployment and maintenance role"],
     stack: ["NestJS", "REST API", "TypeORM", "Mongoose", "MySQL", "MongoDB", "Docker", "TODO: frontend framework"],
     architecture: "Web and mobile clients call a NestJS REST API organised into feature modules, with MySQL and MongoDB for data and external services for notifications and tracking. The diagrams are in the gallery.",
     gallery: ["wmsDashboard", "wmsTasks", "wmsDetail", "wmsFlow", "wmsArch"],
-    challenges: [["Main challenge", "TODO: describe the problem and your solution"]],
-    results: ["TODO: describe how it changed day-to-day work"]
+    challenges: [
+      ["Vehicle data spread across several servers", "Vehicle registration data was held on several servers. I connected the API to each of them and let users choose which server a vehicle belongs to."],
+      ["Slow photo uploads and timeouts", "Large or numerous job photos made uploads slow and prone to timeouts. I resized images before upload and sent them in background batches."]
+    ],
+    results: ["Made job dispatching easier", "Gave faster access to technician queues and field records", "Helped the team handle more jobs per day"]
   },
   {
     id: "attendance", name: "Geofencing Attendance Application", short: "Geofencing attendance",
@@ -84,11 +87,11 @@ window.PROJECTS = [
     purpose: "Record employee check-in and check-out with validation of the employee's location.",
     features: ["Check-in", "Check-out", "Geofencing / location validation", "Live map showing the current position and time at check-in", "Check-in history with place name and time", "The same app also offers technician jobs, fuel level calculation and a GPS map camera"],
     responsibilities: ["Designed the application independently", "Developed the application independently"],
-    stack: ["Ionic", "Capacitor", "TODO: backend", "TODO: database"],
-    architecture: "An Ionic and Capacitor mobile client with location validation. TODO: describe how records are sent and stored.",
+    stack: ["Ionic", "Capacitor", "MongoDB", "TODO: backend"],
+    architecture: "An Ionic and Capacitor mobile client with location validation. Work areas are drawn on a web page and stored in MongoDB, using its geospatial features to validate locations.",
     gallery: ["attHome", "attIn", "attGeo", "attHistory"],
-    challenges: [["Location validation", "TODO: describe how you handled location accuracy and permissions, if relevant"]],
-    results: ["TODO: add the business impact"]
+    challenges: [["Accurate, live location", "The app requests high-accuracy GPS permission and shows the user's current position in real time."]],
+    results: ["Attendance is saved instantly with one tap", "Technicians can check in without visiting the office, so they can reach customers sooner"]
   },
   {
     id: "integration", name: "GPS Data Integration for External Partners", short: "Partner integration",
@@ -100,6 +103,6 @@ window.PROJECTS = [
     architecture: "A Spring Boot scheduled job reads new positions and device data from MySQL and posts them as JSON over HTTPS to the partner endpoint. The diagrams are in the gallery.",
     gallery: ["intArch", "intFlow", "intData", "intMonitor"],
     challenges: [["Partner endpoint failures", "Rows are deleted only after the partner returns HTTP 200. Otherwise they are kept and sent again in the next cycle."]],
-    results: ["TODO: add the business impact, without naming partners"]
+    results: ["Offering system integration made it easier for customers to decide to adopt the service"]
   }
 ];
