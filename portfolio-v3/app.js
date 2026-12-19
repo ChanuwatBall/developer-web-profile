@@ -184,6 +184,15 @@
   const Section = ({ id, title, intro, children }) => html`<section id=${id}><div className="wrap">
     <div className="head"><h2>${title}</h2>${intro && html`<p>${intro}</p>`}</div>${children}</div></section>`;
 
+  const HERO_SKILLS = [
+    ["React", "react/react-original", "c1"],
+    ["Spring Boot", "spring/spring-original", "c2"],
+    ["NestJS", "nestjs/nestjs-original", "c3"],
+    ["MongoDB", "mongodb/mongodb-original", "c4"],
+    ["Docker", "docker/docker-original", "c5"],
+    ["Kubernetes", "kubernetes/kubernetes-plain", "c6"]
+  ];
+
   const Hero = () => html`<section id="home" className="hero"><${FleetField}/><div className="wrap">
     <div className="hero-grid">
       <div>
@@ -195,9 +204,10 @@
           <a className="btn" href="#contact" onClick=${go("contact")}>Contact Me</a>
         </div>
       </div>
-      <div className="portrait">
-        <${Picture} id="profile" className="profile"/>
-        <p><span>Phuket, Thailand</span><span>7.88° N, 98.39° E</span></p>
+      <div className="cover">
+        <div className="orbit" aria-hidden="true"><i/><i/></div>
+        <img className="portrait" src="images/me-transparent.png" alt="Chanuwat Thongbut"/>
+        ${HERO_SKILLS.map(([name, icon, pos]) => html`<span key=${name} className=${"chip " + pos}><img src=${"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/" + icon + ".svg"} alt="" width="22" height="22"/>${name}</span>`)}
       </div>
     </div>
     <dl className="facts">
@@ -217,7 +227,7 @@
         <p>I can take ownership of a software project independently, from requirements analysis and system design through development, deployment and ongoing maintenance.</p>
         <h3>Career background</h3>
         <p>I have about 8 years of experience in software development. Since November 2019 I have worked at Andaman Tracking Co., Ltd. in Phuket as a Programmer / Full-stack Developer, on GPS tracking services, internal business software and integrations with external systems.</p>
-        <p><${Text} value="TODO: add earlier roles or study that make up the rest of your experience"/></p>
+        <p>Before that I studied Business Computer at Phuket Rajabhat University (graduated 2019, GPA 3.45), and worked as a web designer and as a computer technician intern in Phuket.</p>
       </div>
       <div className="principles">
         <div><h3>Engineering mindset</h3><p>I treat an application as one system. A slow screen may start in a query, an index or a deployment setting, so I follow the problem across layers until I find its cause.</p></div>
@@ -314,9 +324,26 @@
         <p className="company">Andaman Tracking Co., Ltd.</p>
         <p>Phuket, Thailand</p>
         <p>November 2019 – Present</p>
-        <p><${Text} value="TODO: verify dates and current status before publishing"/></p>
       </div>
       <${List} items=${["Develop and maintain company software systems.", "Design and implement frontend and backend applications.", "Develop and maintain REST APIs.", "Work with relational and NoSQL databases.", "Optimize database queries and indexes.", "Deploy applications using Docker and Kubernetes.", "Integrate GPS data with external partner systems.", "Troubleshoot and improve production systems."]}/>
+    </div>
+    ${EARLIER_JOBS.map((j) => html`<div className="job" key=${j.company}>
+      <div>
+        <h3>${j.title}</h3>
+        <p className="company">${j.company}</p>
+        <p>${j.location}</p>
+        <p>${j.period}</p>
+      </div>
+      <${List} items=${j.items}/>
+    </div>`)}
+    <div className="job" id="education">
+      <div>
+        <h3>Education</h3>
+        <p className="company">${EDUCATION.school}</p>
+        <p>${EDUCATION.location}</p>
+        <p>${EDUCATION.year}</p>
+      </div>
+      <${List} items=${[EDUCATION.degree, EDUCATION.faculty, EDUCATION.gpa]}/>
     </div>
   <//>`;
 
@@ -342,7 +369,7 @@
           <div><dt>Title</dt><dd>Senior Full-stack Developer</dd></div>
           <div><dt>Location</dt><dd>Phuket, Thailand</dd></div>
           <div><dt>Email</dt><dd>${CONTACT.email}</dd></div>
-          ${profile("LinkedIn", CONTACT.linkedin)}
+          ${CONTACT.linkedin && profile("LinkedIn", CONTACT.linkedin)}
           ${profile("GitHub", CONTACT.github)}
         </dl>
       </div>

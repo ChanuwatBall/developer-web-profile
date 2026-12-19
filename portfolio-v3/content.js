@@ -3,7 +3,7 @@
    Any string that starts with "TODO" is shown as a highlighted placeholder. */
 
 window.IMAGES = {
-  profile:        { label: "Profile photo", src: null, icon: "person" },
+  profile:        { label: "Profile photo", src: "images/me.JPG", icon: "person" },
 
   gpsBackend:     { label: "GPS Backend Architecture Diagram", src: "images/main-gps-backend-architecture.svg", icon: "diagram" },
   gpsClient:      { label: "Client / API Workflow: realtime route tracking", src: "images/main-workflow-realtime-tracking.svg", icon: "diagram" },
@@ -34,8 +34,28 @@ window.IMAGES = {
 window.CONTACT = {
   email: "chanuwat1005@gmail.com",
   linkedin: null,   // e.g. "https://www.linkedin.com/in/your-handle"
-  github: null      // e.g. "https://github.com/your-handle"
+  github: "https://github.com/ChanuwatBall"
 };
+
+window.EDUCATION = {
+  degree: "Bachelor's degree, Business Computer",
+  faculty: "Faculty of Management Sciences",
+  school: "Phuket Rajabhat University",
+  location: "Phuket, Thailand",
+  year: "Graduated 2019",
+  gpa: "GPA 3.45"
+};
+
+window.EARLIER_JOBS = [
+  {
+    title: "Web Designer", company: "Grapho Design Ltd.", location: "Phuket, Thailand", period: "December 2018 – February 2019 (3 months)",
+    items: ["Worked on graphic design jobs for clients.", "Designed the company website in Adobe Illustrator and built it with WordPress (graphodesign.com)."]
+  },
+  {
+    title: "Intern", company: "S.D. Phuket Computer Ltd.", location: "Phuket, Thailand", period: "July 2018 – August 2018 (2 months)",
+    items: ["Repaired computers and installed Windows, drivers and application software on desktops and notebooks.", "Learned to repair inkjet printers.", "Delivered products to customers."]
+  }
+];
 
 window.SKILLS = [
   ["Frontend", ["React", "Vue.js", "JavaScript", "Functional Components", "Redux", "Vuex"]],
@@ -71,8 +91,8 @@ window.PROJECTS = [
     overview: "An internal company web application for managing tasks and tracking work progress and status.",
     purpose: "Give the company one place to manage tasks and see where each piece of work stands.",
     features: ["Task management", "Work status tracking: pending, in progress and completed", "Dashboard summary of job counts", "Technician assignment with Telegram notification", "File attachments on jobs", "Vehicle sync to the tracking service when a job is finished"],
-    responsibilities: ["Designed the system", "Primarily developed it independently", "Enhanced the web interface and API to meet user needs, such as adding new job types and statuses", "TODO: add deployment and maintenance role"],
-    stack: ["NestJS", "REST API", "TypeORM", "Mongoose", "MySQL", "MongoDB", "Docker", "TODO: frontend framework"],
+    responsibilities: ["Designed the system", "Primarily developed it independently", "Enhanced the web interface and API to meet user needs, such as adding new job types and statuses", "Deployed to production after each new feature was finished, and maintained the system afterwards"],
+    stack: ["NestJS", "REST API", "TypeORM", "Mongoose", "MySQL", "MongoDB", "Docker", "Quasar"],
     architecture: "Web and mobile clients call a NestJS REST API organised into feature modules, with MySQL and MongoDB for data and external services for notifications and tracking. The diagrams are in the gallery.",
     gallery: ["wmsDashboard", "wmsTasks", "wmsDetail", "wmsFlow", "wmsArch"],
     challenges: [
@@ -87,7 +107,7 @@ window.PROJECTS = [
     purpose: "Record employee check-in and check-out with validation of the employee's location.",
     features: ["Check-in", "Check-out", "Geofencing / location validation", "Live map showing the current position and time at check-in", "Check-in history with place name and time", "The same app also offers technician jobs, fuel level calculation and a GPS map camera"],
     responsibilities: ["Designed the application independently", "Developed the application independently"],
-    stack: ["Ionic", "Capacitor", "MongoDB", "TODO: backend"],
+    stack: ["Ionic", "Capacitor", "MongoDB", "Java", "Spring Boot"],
     architecture: "An Ionic and Capacitor mobile client with location validation. Work areas are drawn on a web page and stored in MongoDB, using its geospatial features to validate locations.",
     gallery: ["attHome", "attIn", "attGeo", "attHistory"],
     challenges: [["Accurate, live location", "The app requests high-accuracy GPS permission and shows the user's current position in real time."]],
