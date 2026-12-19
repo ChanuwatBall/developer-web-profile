@@ -1,0 +1,14 @@
+[build]
+  # Static site: no build step, serve the portfolio-v3 folder as-is.
+  publish = "portfolio-v3"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
