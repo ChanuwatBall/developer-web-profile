@@ -1,0 +1,5 @@
+# Static site: plain HTML, CSS and JavaScript with no build step.
+# React and htm load from a CDN at runtime, so nothing needs installing or compiling,
+# and Netlify publishes the portfolio-v3 folder as it is.
+[build]
+  publish = "portfolio-v3"
